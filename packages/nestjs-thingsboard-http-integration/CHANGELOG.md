@@ -1,5 +1,25 @@
 # Changelog
 
+## [4.0.0](https://github.com/emackie-eddaic/nestjs-services/compare/nestjs-thingsboard-http-integration-v3.2.0...nestjs-thingsboard-http-integration-v4.0.0) (2026-12-03)
+
+
+### ⚠ BREAKING CHANGES
+
+* **nestjs-cacheable:** clear the DNS fallback timer and remove the lookup wrapper ([#186](https://github.com/emackie-eddaic/nestjs-services/issues/186))
+
+### Bug Fixes
+
+* **nestjs-cacheable:** clear the DNS fallback timer and remove the lookup wrapper ([#186](https://github.com/emackie-eddaic/nestjs-services/issues/186)) ([9c31558](https://github.com/emackie-eddaic/nestjs-services/commit/9c3155878271bc7e2c833bb311be3cc67b33f229))
+* **nestjs-cacheable:** declare the public module, service, and types ([9c31558](https://github.com/emackie-eddaic/nestjs-services/commit/9c3155878271bc7e2c833bb311be3cc67b33f229))
+* **nestjs-thingsboard-http-integration:** use the bound CacheableLookup ([9c31558](https://github.com/emackie-eddaic/nestjs-services/commit/9c3155878271bc7e2c833bb311be3cc67b33f229))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @eddaic/nestjs-cacheable bumped from ^7.2.0 to ^8.0.0
+
 ## [3.2.0](https://github.com/emackie-eddaic/nestjs-services/compare/nestjs-thingsboard-http-integration-v3.1.0...nestjs-thingsboard-http-integration-v3.2.0) (2026-11-27)
 
 
