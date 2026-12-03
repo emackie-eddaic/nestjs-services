@@ -26,7 +26,7 @@
   },
   "devDependencies": {
     "@nestjs/axios": "^12.0.2",
-    "@nestjs/common": "^12.6.0",
+    "@nestjs/common": "^12.6.3",
     "rxjs": "^7.8.2"
   },
   "peerDependencies": {
