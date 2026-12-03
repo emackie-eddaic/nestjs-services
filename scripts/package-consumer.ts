@@ -131,7 +131,15 @@ async function check() {
     }).compile();
     try {
       await module.init();
-      assert.ok(module.get(CacheableService) instanceof CacheableService);
+      const cacheable = module.get(CacheableService);
+      assert.ok(cacheable instanceof CacheableService);
+      const cacheableApi: Record<keyof CacheableService, true> = {
+        cacheable: true,
+        onApplicationShutdown: true,
+      };
+      void cacheableApi;
+      assert.equal('lookup' in cacheable, false);
+      assert.equal(typeof cacheable.cacheable.lookup, 'function');
       const maps = module.get(GoogleMapsService);
       assert.ok(maps.client instanceof Client);
       assert.deepEqual(

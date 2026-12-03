@@ -12,9 +12,4 @@ export class CacheableService implements OnApplicationShutdown {
     };
     clearInterval(_fallbackInterval);
   }
-
-  lookup() {
-    // eslint-disable-next-line @typescript-eslint/unbound-method
-    return this.cacheable.lookup;
-  }
 }

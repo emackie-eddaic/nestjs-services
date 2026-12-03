@@ -44,8 +44,9 @@ describe('ThingsBoardHttpIntegrationModule', () => {
         const service =
           module.get<ThingsBoardHttpIntegrationService>('CONSUMER');
         const http = module.get(HttpService);
-        const cacheable = module.get(CacheableService);
-        expect(http.axiosRef.defaults.lookup).toBe(cacheable.lookup());
+        const cacheable = module.get(CacheableService).cacheable;
+        // eslint-disable-next-line @typescript-eslint/unbound-method -- CacheableLookup binds lookup in its constructor.
+        expect(http.axiosRef.defaults.lookup).toBe(cacheable.lookup);
 
         const body = {
           deviceName: 'sensor-1',

@@ -13,8 +13,9 @@ import { ThingsBoardHttpIntegrationService } from './things-board-http-integrati
     HttpModule.registerAsync({
       imports: [CacheableModule],
       inject: [CacheableService],
-      useFactory: (cacheable: CacheableService) => ({
-        lookup: cacheable.lookup(),
+      useFactory: (service: CacheableService) => ({
+        // eslint-disable-next-line @typescript-eslint/unbound-method -- CacheableLookup binds lookup in its constructor.
+        lookup: service.cacheable.lookup,
       }),
     }),
   ],
