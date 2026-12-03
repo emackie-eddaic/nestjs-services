@@ -29,3 +29,21 @@ describe('CacheableService', () => {
     expect(service).toBeDefined();
   });
 });
+
+it('clears the DNS fallback interval when the Nest application context closes', async () => {
+  jest.useFakeTimers();
+
+  try {
+    const module = await Test.createTestingModule({
+      imports: [CacheableModule],
+    }).compile();
+
+    const timersBeforeClose = jest.getTimerCount();
+    await module.close();
+
+    expect(timersBeforeClose).toBe(1);
+    expect(jest.getTimerCount()).toBe(0);
+  } finally {
+    jest.useRealTimers();
+  }
+});

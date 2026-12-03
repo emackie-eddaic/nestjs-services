@@ -13,8 +13,8 @@ import { ThingsBoardHttpIntegrationService } from './things-board-http-integrati
     HttpModule.registerAsync({
       imports: [CacheableModule],
       inject: [CacheableService],
-      useFactory: (cacheable: CacheableService) => ({
-        lookup: cacheable.lookup(),
+      useFactory: (service: CacheableService) => ({
+        lookup: service.cacheable.lookup,
       }),
     }),
   ],
