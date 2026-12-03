@@ -14,7 +14,7 @@ npm install @eddaic/nestjs-cacheable @nestjs/axios @nestjs/config
 
 ## Usage
 
-Pass the bound `service.cacheable.lookup` function to HTTP clients. Replace calls to the removed `service.lookup()` wrapper with that property.
+Pass the bound `service.cacheable.lookup` function to HTTP clients.
 
 ```typescript
 import { CacheableModule, CacheableService } from '@eddaic/nestjs-cacheable';
