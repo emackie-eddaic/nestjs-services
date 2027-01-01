@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@googlemaps/places": "^3.1.0",
-    "@nestjs/common": "^12.6.3"
+    "@nestjs/common": "^12.7.6"
   },
   "peerDependencies": {
     "@googlemaps/places": "^3.0.0",
